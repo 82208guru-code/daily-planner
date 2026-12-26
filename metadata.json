@@ -1,0 +1,6 @@
+{
+  "name": "SayPlan",
+  "description": "Speak or type your plans in English, Hindi, or Hinglish and get an organized, conflict-checked task list with browser reminders and .ics calendar export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
